@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-auditlog
-  version: "3.4.2"
+  version: "3.4.3"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: c4682982f2a7e18867a0893b4242fcc1608ed8256a1ddf885b5f80120addc2a3
+  sha256: c1dd5c312ca5cca9612dfea200ce4ebc1e3b1fba7aad99688d9bd5c0a6badd17
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
